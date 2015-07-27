@@ -1,3 +1,2 @@
-yaourt -S nw.js 
 
 
